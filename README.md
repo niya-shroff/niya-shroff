@@ -4,11 +4,11 @@
 
 [![Website](https://img.shields.io/badge/-niyashroff.me-000000?logo=googlechrome&logoColor=white)](https://niyashroff.me)
 
-AI Product Manager @ JPMorgan Chase & Co. 
+AI Product Manager @ JPMorganChase (CIB Global Payments)
 <br/>
 📍New York Metro Area
 <br/>
-**AI Product Manager | AI Engineer | System Designer**
+**Product Manager | Fullstack Engineer | System Designer**
 
 <br/>
 
@@ -27,9 +27,15 @@ AI Product Manager @ JPMorgan Chase & Co.
 
 ## About Me
 
-As an associate, building products at the intersection of AI, data, and human interaction, incorporating ever-evolving best practices and modern tech stacks. From vector search and agentic workflows to real-time computer vision and full-stack platforms, I focus on designing systems that don’t just process data, but also interpret and act on it.
+I'm an AI Product Manager at JPMorgan Chase & Co., building within Global Payments and exploring the intersection of AI, product strategy, and human interaction.
 
-I’m interested in how information moves through different layers of abstraction: from raw inputs, to structured representations, to intelligent decision-making systems. Across my work, I’ve explored this through retrieval systems, automation pipelines, and interactive applications that bridge machine perception with human intent.
+With a background in software engineering across JPMorgan's Private Bank, Asset Management, and other technology teams, I bring a hands-on technical perspective to product development. I've built full-stack applications, designed data pipelines, and developed agentic workflows using technologies like RAG, LLMs, and LangGraph.
+
+Now, I focus on translating complex technical capabilities into meaningful products: identifying opportunities, designing intelligent workflows, and building AI-powered experiences that solve real problems.
+
+I'm particularly interested in how information moves through different layers of abstraction: from raw inputs, to structured representations, to intelligent decision-making systems. Whether it's agentic AI, retrieval systems, automation, or interactive applications, I love building things that make technology feel a little more human.
+
+At my core: a product thinker, an engineer at heart, and an enthusiastic problem solver. ☻
 
 ---
 
