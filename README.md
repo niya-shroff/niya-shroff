@@ -27,15 +27,9 @@ AI Product Manager @ JPMorganChase (CIB Global Payments)
 
 ## About Me
 
-I'm an associate AI Product Manager at JPMorgan Chase & Co., building within Global Payments and exploring the intersection of AI, product strategy, and human interaction.
+I'm an Associate AI Product Manager at JPMorgan Chase & Co., building within Global Payments at the intersection of AI, product strategy, and human interaction. With a background in software engineering across JPMorgan's Private Bank and Asset Management, I bring a technical foundation to product development, having built full-stack applications, data pipelines, and agentic workflows using RAG, LLMs, and LangGraph.
 
-With a background in software engineering across JPMorgan's Private Bank, Asset Management, and other technology teams, I bring a hands-on technical perspective to product development. I've built full-stack applications, designed data pipelines, and developed agentic workflows using technologies like RAG, LLMs, and LangGraph.
-
-Now, I focus on translating complex technical capabilities into meaningful products: identifying opportunities, designing intelligent workflows, and building AI-powered experiences that solve real problems.
-
-I'm particularly interested in how information moves through different layers of abstraction: from raw inputs, to structured representations, to intelligent decision-making systems. Whether it's agentic AI, retrieval systems, automation, or interactive applications, I love building things that make technology feel a little more human.
-
-At my core: a product thinker, an engineer at heart, and an enthusiastic problem solver. ☻
+I enjoy translating complex technical capabilities into meaningful products by identifying opportunities, designing intelligent workflows, and building AI-powered experiences that solve real problems. I'm particularly interested in agentic AI, intelligent systems, and making technology feel a little more human. At my core: a product thinker, an engineer at heart, and an enthusiastic problem solver. ☻
 
 ---
 
