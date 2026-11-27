@@ -57,6 +57,27 @@ Semantic music intelligence platform that turns Spotify libraries into a vector-
 
 <td width="50%">
 
+### PRISM: A Creative Intelligence & Multi-Agent Curation Platform
+Local-first AI platform that analyzes, evaluates, and curates photography and music collections using computer vision, specialized agents, and personalized preference learning.
+
+- Multi-agent evaluation of creative assets across composition, lighting, mood, and quality
+- Computer vision and OpenCLIP embeddings for semantic understanding
+- Intelligent ranking and curation using preference learning and diversity optimization
+- Modular decision engines and benchmarking to compare AI evaluation approaches
+- Local-first architecture with interactive PRISM Studio
+
+**Tech:** Python • FastAPI • OpenCLIP • Computer Vision • Multi-Agent Systems • SQLite • Pydantic
+
+🔗 https://github.com/niya-shroff/prism
+
+</td>
+
+</tr>
+
+<tr>
+
+<td width="50%">
+
 ### Touchless Control  
 Real-time gesture-based computer interaction system using computer vision.
 
@@ -68,26 +89,6 @@ Real-time gesture-based computer interaction system using computer vision.
 **Tech:** Python • OpenCV • MediaPipe • Streamlit • PyAutoGUI  
 
 🔗 https://github.com/niya-shroff/touchless-control  
-
-</td>
-
-</tr>
-
-<tr>
-
-<td width="50%">
-
-### SMA Intelligence Platform  (WIP)
-Full-stack financial simulation system for SMA-based strategies with future ML + agent components coming .
-
-- SMA-based signal generation and backtesting
-- ML pipeline for prediction + feature engineering
-- agent-based explanation + analysis layer
-- Dockerized backend + frontend architecture
-
-**Tech:** Python • FastAPI • React • Docker • ML Pipelines  
-
-🔗 https://github.com/niya-shroff/sma-intelligence-platform  
 
 </td>
 
