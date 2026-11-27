@@ -27,7 +27,7 @@ AI Product Manager @ JPMorganChase (CIB Global Payments)
 
 ## About Me
 
-I'm an AI Product Manager at JPMorgan Chase & Co., building within Global Payments and exploring the intersection of AI, product strategy, and human interaction.
+I'm an associate AI Product Manager at JPMorgan Chase & Co., building within Global Payments and exploring the intersection of AI, product strategy, and human interaction.
 
 With a background in software engineering across JPMorgan's Private Bank, Asset Management, and other technology teams, I bring a hands-on technical perspective to product development. I've built full-stack applications, designed data pipelines, and developed agentic workflows using technologies like RAG, LLMs, and LangGraph.
 
