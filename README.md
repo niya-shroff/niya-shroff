@@ -60,10 +60,10 @@ Semantic music intelligence platform that turns Spotify libraries into a vector-
 ### PRISM: A Creative Intelligence & Multi-Agent Curation Platform
 Analyzes, evaluates, and curates photography and music collections using computer vision and agents
 
-- Multi-agent evaluation of creative assets across composition, lighting, mood, and quality
-- Computer vision and OpenCLIP embeddings for semantic understanding
-- Intelligent ranking and curation using preference learning and diversity optimization
-- Modular decision engines and benchmarking to compare AI evaluation approaches
+- Multi-agent evaluation of creative assets across composition, lighting, etc.
+- Computer vision and OpenCLIP embeddings 
+- Intelligent ranking and curation using preference learning
+- Modular decision engines and comparative evals benchmarking
   
 **Tech:** Python • FastAPI • OpenCLIP • Computer Vision • Multi-Agent Systems • SQLite • Pydantic
 
